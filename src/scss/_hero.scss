@@ -1,0 +1,107 @@
+@use "variables" as v;
+@use "mixins" as m;
+
+.hero-section {
+  background: radial-gradient(120% 120% at 15% 0%, v.$brand-50 0%, v.$surface 55%, #ffffff 100%);
+}
+
+.eyebrow-badge {
+  background: #fff;
+  border: 1px solid v.$border;
+  color: v.$brand-600;
+  border-radius: 999px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.hero-title {
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+}
+
+.hero-highlight {
+  background: linear-gradient(135deg, v.$brand-500, v.$brand-400);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+// Sprint board mockup
+.sprint-board {
+  @include m.card-surface(v.$radius-lg);
+  overflow: hidden;
+  transition: box-shadow v.$transition-base, transform v.$transition-base;
+
+  &:hover {
+    box-shadow: v.$shadow-card;
+  }
+}
+
+.sprint-board__header {
+  border-bottom: 1px solid v.$border;
+}
+
+.sprint-board__dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.task-card {
+  border-radius: v.$radius-sm;
+  padding: 0;
+
+  & + & {
+    margin-top: 0.65rem;
+  }
+}
+
+.task-bar {
+  &--amber { @include m.task-pill(v.$amber-400); }
+  &--green { @include m.task-pill(#4ade80); }
+  &--rose  { @include m.task-pill(#fb7185); }
+  &--blue  { @include m.task-pill(#60a5fa); }
+  &--violet{ @include m.task-pill(v.$brand-400); }
+}
+
+.velocity-chip {
+  background: linear-gradient(135deg, v.$brand-500, v.$brand-900);
+  color: #fff;
+  border-radius: v.$radius-md;
+  box-shadow: v.$shadow-card;
+}
+
+.logo-strip li {
+  color: v.$muted;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  opacity: 0.7;
+  transition: opacity v.$transition-base;
+
+  &:hover {
+    opacity: 1;
+  }
+}
+
+// Compact feature strip (light-touch extra content)
+.feature-chip {
+  @include m.card-surface(v.$radius-md);
+  padding: 1.3rem 1.2rem;
+  transition: transform v.$transition-base, box-shadow v.$transition-base;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: v.$shadow-card;
+  }
+}
+
+.feature-chip__icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.85rem;
+}

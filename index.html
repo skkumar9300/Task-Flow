@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow — Organize Work, Achieve More Together</title>
+  <meta name="description" content="TaskFlow helps small teams plan, track, and ship work without the chaos of scattered spreadsheets and chats. Start your free trial today." />
+
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="TaskFlow — Organize Work, Achieve More Together" />
+  <meta property="og:description" content="Simple project management for small teams. Plan, track, and ship work in one place." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind (compiled) -->
+  <link rel="stylesheet" href="dist/css/tailwind.css" />
+  <!-- Custom SCSS (compiled) -->
+  <link rel="stylesheet" href="dist/css/main.css" />
+
+  <!-- Lucide icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+  <script src="src/js/main.js" defer></script>
+</head>
+<body class="font-sans text-ink antialiased">
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="site-header sticky top-0 z-50 border-b border-[#e8e6f5]">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-16 flex items-center justify-between" aria-label="Main navigation">
+      <a href="#" class="flex items-center gap-2 font-extrabold text-lg shrink-0">
+        <span class="brand-mark w-7 h-7 rounded-md text-white flex items-center justify-center">
+          <i data-lucide="check" class="w-4 h-4" aria-hidden="true"></i>
+        </span>
+        TaskFlow
+      </a>
+
+      <ul class="hidden md:flex items-center gap-8 text-sm">
+        <li><a href="#" class="nav-link">Features</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#" class="nav-link">Resources</a></li>
+        <li><a href="#" class="nav-link">Company</a></li>
+      </ul>
+
+      <div class="hidden md:flex items-center gap-5">
+        <a href="#" class="nav-link text-sm">Login</a>
+        <a href="#" class="btn-primary text-sm px-4 py-2.5">Get Started</a>
+      </div>
+
+      <button id="menu-toggle" class="md:hidden p-2 -mr-2 rounded-md hover:bg-surface" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation menu">
+        <i data-lucide="menu" class="w-6 h-6" aria-hidden="true"></i>
+      </button>
+    </nav>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu md:hidden fixed inset-0 z-[60] bg-white flex flex-col">
+    <div class="flex items-center justify-between h-16 px-5 border-b border-[#e8e6f5]">
+      <a href="#" class="flex items-center gap-2 font-extrabold text-lg shrink-0">
+        <span class="brand-mark w-7 h-7 rounded-md text-white flex items-center justify-center">
+          <i data-lucide="check" class="w-4 h-4" aria-hidden="true"></i>
+        </span>
+        TaskFlow
+      </a>
+      <button id="menu-close" class="p-2 -mr-2 rounded-md hover:bg-surface" aria-label="Close navigation menu">
+        <i data-lucide="x" class="w-6 h-6" aria-hidden="true"></i>
+      </button>
+    </div>
+    <ul class="flex flex-col gap-1 px-5 py-6 text-base overflow-y-auto">
+      <li><a href="#" class="nav-link block py-3 text-base">Features</a></li>
+      <li><a href="#pricing" class="nav-link block py-3 text-base">Pricing</a></li>
+      <li><a href="#" class="nav-link block py-3 text-base">Resources</a></li>
+      <li><a href="#" class="nav-link block py-3 text-base">Company</a></li>
+      <li class="pt-4 flex flex-col gap-3">
+        <a href="#" class="btn-outline text-center px-4 py-3">Login</a>
+        <a href="#" class="btn-primary text-center px-4 py-3">Get Started</a>
+      </li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-14 pb-16 lg:pt-20 lg:pb-24">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-10 items-center">
+
+          <!-- Copy -->
+          <div>
+            <span class="eyebrow-badge inline-flex items-center gap-2 px-3.5 py-1.5 text-xs mb-6">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5" aria-hidden="true"></i>
+              NEW · TEAM WORKSPACES
+            </span>
+
+            <h1 id="hero-heading" class="hero-title text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold mb-6">
+              Organize Work,<br />
+              Achieve <span class="hero-highlight">More Together</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-[#6b6880] max-w-md mb-8 leading-relaxed">
+              TaskFlow helps small teams plan, track, and ship work without the chaos of scattered spreadsheets and chats.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 mb-10">
+              <a href="#" class="btn-primary px-6 py-3.5 text-sm">Start Free Trial</a>
+              <a href="#" class="inline-flex items-center gap-2 text-sm font-semibold text-ink hover:text-brand-600 transition-colors">
+                <i data-lucide="play-circle" class="w-4 h-4" aria-hidden="true"></i>
+                See how it works
+              </a>
+            </div>
+
+            <div>
+              <p class="text-xs text-[#6b6880] mb-3">Trusted by 2,000+ teams at companies like</p>
+              <ul class="logo-strip flex flex-wrap items-center gap-x-7 gap-y-2 text-sm" aria-label="Trusted by companies">
+                <li>NimbusHR</li>
+                <li>Brightloop</li>
+                <li>Verto</li>
+                <li>Cascade Labs</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Sprint board mockup -->
+          <div class="relative">
+            <div class="sprint-board p-5 sm:p-6">
+              <div class="sprint-board__header flex items-center justify-between pb-4 mb-4">
+                <h2 class="font-bold text-sm">Sprint Board</h2>
+                <div class="flex items-center gap-1.5" aria-hidden="true">
+                  <span class="sprint-board__dot bg-[#f87171]"></span>
+                  <span class="sprint-board__dot bg-[#fbbf24]"></span>
+                  <span class="sprint-board__dot bg-[#34d399]"></span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-3 gap-3 text-xs">
+                <div>
+                  <p class="font-semibold text-[#6b6880] mb-2 uppercase tracking-wide text-[0.65rem]">To Do</p>
+                  <div class="task-card"><span class="task-bar task-bar--amber block w-full"></span></div>
+                  <div class="task-card"><span class="task-bar task-bar--blue block w-3/4"></span></div>
+                </div>
+                <div>
+                  <p class="font-semibold text-[#6b6880] mb-2 uppercase tracking-wide text-[0.65rem]">In Progress</p>
+                  <div class="task-card"><span class="task-bar task-bar--green block w-full"></span></div>
+                  <div class="task-card"><span class="task-bar task-bar--rose block w-2/3"></span></div>
+                </div>
+                <div>
+                  <p class="font-semibold text-[#6b6880] mb-2 uppercase tracking-wide text-[0.65rem]">Done</p>
+                  <div class="task-card"><span class="task-bar task-bar--green block w-full"></span></div>
+                  <div class="task-card"><span class="task-bar task-bar--violet block w-4/5"></span></div>
+                </div>
+              </div>
+
+              <p class="text-xs text-[#6b6880] mt-5">12 of 20 tasks complete this sprint</p>
+            </div>
+
+            <div class="velocity-chip absolute -bottom-6 -right-3 sm:-right-6 px-5 py-4">
+              <p class="text-[0.65rem] uppercase tracking-wide opacity-80">Team Velocity</p>
+              <p class="text-2xl font-extrabold">+18%</p>
+              <p class="text-[0.65rem] opacity-80">vs last sprint</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPACT FEATURE STRIP (light-touch extra content) ============ -->
+    <section class="py-14 lg:py-16" aria-labelledby="features-heading">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <h2 id="features-heading" class="sr-only">Why teams choose TaskFlow</h2>
+        <div class="grid sm:grid-cols-3 gap-5">
+          <div class="feature-chip">
+            <span class="feature-chip__icon bg-brand-50 text-brand-600"><i data-lucide="kanban" class="w-4.5 h-4.5" aria-hidden="true"></i></span>
+            <h3 class="font-semibold text-sm mb-1">Visual task boards</h3>
+            <p class="text-sm text-[#6b6880]">See exactly where every project stands, at a glance.</p>
+          </div>
+          <div class="feature-chip">
+            <span class="feature-chip__icon bg-amber-50 text-amber-500"><i data-lucide="users" class="w-4.5 h-4.5" aria-hidden="true"></i></span>
+            <h3 class="font-semibold text-sm mb-1">Built for small teams</h3>
+            <p class="text-sm text-[#6b6880]">Assign owners and keep everyone on the same page.</p>
+          </div>
+          <div class="feature-chip">
+            <span class="feature-chip__icon bg-emerald-50 text-emerald-600"><i data-lucide="trending-up" class="w-4.5 h-4.5" aria-hidden="true"></i></span>
+            <h3 class="font-semibold text-sm mb-1">Track real progress</h3>
+            <p class="text-sm text-[#6b6880]">Velocity and completion rates update automatically.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section id="pricing" class="py-16 lg:py-24" aria-labelledby="pricing-heading">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <h2 id="pricing-heading" class="text-3xl sm:text-4xl font-extrabold mb-3">Simple, Transparent Pricing</h2>
+          <p class="text-[#6b6880]">Start free. Upgrade as your team grows. Cancel anytime.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 lg:gap-8 items-start">
+
+          <!-- Basic -->
+          <article class="pricing-card pricing-card--basic">
+            <h3 class="font-bold text-lg mb-1">Basic</h3>
+            <p class="pricing-card__desc text-sm text-[#6b6880] mb-6">For individuals getting started</p>
+            <p class="mb-6">
+              <span class="pricing-card__price text-4xl font-extrabold transition-colors">$9</span>
+              <span class="pricing-card__period text-sm text-[#6b6880]">/month</span>
+            </p>
+            <a href="#" class="pricing-cta btn-outline text-center px-4 py-3 text-sm mb-8">Choose Basic</a>
+            <ul class="space-y-3 text-sm">
+              <li class="feature-item"><i data-lucide="check-circle" class="w-4 h-4" aria-hidden="true"></i><span>Up to 3 projects</span></li>
+              <li class="feature-item"><i data-lucide="check-circle" class="w-4 h-4" aria-hidden="true"></i><span>Basic task boards</span></li>
+              <li class="feature-item"><i data-lucide="check-circle" class="w-4 h-4" aria-hidden="true"></i><span>1 GB storage</span></li>
+            </ul>
+          </article>
+
+          <!-- Pro (featured) -->
+          <article class="pricing-card pricing-card--featured md:-translate-y-3">
+            <span class="pricing-badge">POPULAR</span>
+            <h3 class="font-bold text-lg mb-1">Pro</h3>
+            <p class="pricing-card__desc text-sm mb-6">For fast-moving small teams</p>
+            <p class="mb-6">
+              <span class="text-4xl font-extrabold">$29</span>
+              <span class="pricing-card__period text-sm">/month</span>
+            </p>
+            <a href="#" class="pricing-cta btn-primary text-center px-4 py-3 text-sm mb-8">Choose Pro</a>
+            <ul class="space-y-3 text-sm">
+              <li class="feature-item"><i data-lucide="check-circle" class="w-4 h-4" aria-hidden="true"></i><span>Unlimited projects</span></li>
+              <li class="feature-item"><i data-lucide="check-circle" class="w-4 h-4" aria-hidden="true"></i><span>Advanced task boards</span></li>
+              <li class="feature-item"><i data-lucide="check-circle" class="w-4 h-4" aria-hidden="true"></i><span>20 GB storage</span></li>
+              <li class="feature-item"><i data-lucide="check-circle" class="w-4 h-4" aria-hidden="true"></i><span>Priority support</span></li>
+            </ul>
+          </article>
+
+          <!-- Team -->
+          <article class="pricing-card pricing-card--team">
+            <h3 class="font-bold text-lg mb-1">Team</h3>
+            <p class="pricing-card__desc text-sm text-[#6b6880] mb-6">For growing organizations</p>
+            <p class="mb-6">
+              <span class="pricing-card__price text-4xl font-extrabold transition-colors">$79</span>
+              <span class="pricing-card__period text-sm text-[#6b6880]">/month</span>
+            </p>
+            <a href="#" class="pricing-cta btn-outline text-center px-4 py-3 text-sm mb-8">Choose Team</a>
+            <ul class="space-y-3 text-sm">
+              <li class="feature-item"><i data-lucide="check-circle" class="w-4 h-4" aria-hidden="true"></i><span>Unlimited everything</span></li>
+              <li class="feature-item"><i data-lucide="check-circle" class="w-4 h-4" aria-hidden="true"></i><span>Custom workflows</span></li>
+              <li class="feature-item"><i data-lucide="check-circle" class="w-4 h-4" aria-hidden="true"></i><span>SSO &amp; admin controls</span></li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-[#e8e6f5] py-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-[#6b6880]">
+      <p>&copy; 2026 TaskFlow. All rights reserved.</p>
+      <p>Built for the Sarvika Technologies UI Developer Assignment.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

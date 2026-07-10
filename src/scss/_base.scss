@@ -1,0 +1,24 @@
+@use "variables" as v;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: v.$ink;
+  font-feature-settings: "ss01" on;
+}
+
+::selection {
+  background: v.$brand-400;
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

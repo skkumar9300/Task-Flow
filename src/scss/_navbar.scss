@@ -1,0 +1,89 @@
+@use "variables" as v;
+@use "mixins" as m;
+
+.site-header {
+  backdrop-filter: saturate(180%) blur(6px);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.brand-mark {
+  background: linear-gradient(135deg, v.$brand-500, v.$brand-700);
+}
+
+.nav-link {
+  color: v.$muted;
+  font-weight: 500;
+  position: relative;
+  transition: color v.$transition-base;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -4px;
+    height: 2px;
+    background: v.$brand-500;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform v.$transition-base;
+  }
+
+  &:hover {
+    color: v.$ink;
+
+    &::after {
+      transform: scaleX(1);
+    }
+  }
+
+  @include m.focus-ring;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, v.$brand-500, v.$brand-600);
+  color: #fff;
+  border-radius: v.$radius-sm;
+  font-weight: 600;
+  transition: transform v.$transition-base, box-shadow v.$transition-base, filter v.$transition-base;
+  box-shadow: v.$shadow-soft;
+
+  &:hover {
+    filter: brightness(1.06);
+    box-shadow: v.$shadow-glow;
+    transform: translateY(-1px);
+  }
+
+  @include m.focus-ring;
+}
+
+.btn-outline {
+  border: 1px solid v.$border;
+  color: v.$ink;
+  border-radius: v.$radius-sm;
+  font-weight: 600;
+  transition: border-color v.$transition-base, background v.$transition-base;
+
+  &:hover {
+    border-color: v.$brand-400;
+    background: v.$surface;
+  }
+
+  @include m.focus-ring;
+}
+
+// Mobile nav drawer — full-screen overlay sliding in from the left
+.mobile-menu {
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  will-change: transform;
+
+  &.is-open {
+    transform: translateX(0);
+  }
+}
+
+// Prevent background scroll/interaction while the drawer is open
+body.mobile-menu-active {
+  overflow: hidden;
+}

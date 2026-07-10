@@ -1,0 +1,85 @@
+@use "variables" as v;
+@use "mixins" as m;
+
+.pricing-card {
+  @include m.card-surface(v.$radius-lg);
+  padding: 1.85rem;
+  transition: transform v.$transition-base, box-shadow v.$transition-base, border-color v.$transition-base;
+  display: flex;
+  flex-direction: column;
+  border-width: 1.5px;
+  position: relative;
+  overflow: hidden;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: v.$shadow-card;
+  }
+
+  // Basic -> cool blue accent on hover
+  &--basic:hover {
+    border-color: #93c5fd;
+  }
+  &--basic:hover .pricing-card__price {
+    color: #2563eb;
+  }
+
+  // Team -> teal/green accent on hover
+  &--team:hover {
+    border-color: #6ee7b7;
+  }
+  &--team:hover .pricing-card__price {
+    color: #0d9488;
+  }
+
+  &--featured {
+    background: #fff;
+    color: v.$ink;
+    border-color: v.$brand-500;
+    box-shadow: v.$shadow-card;
+
+    .pricing-card__desc,
+    .pricing-card__period {
+      color: v.$muted;
+    }
+
+    &:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 24px 44px -16px rgba(31, 26, 92, 0.3);
+    }
+  }
+}
+
+// Diagonal ribbon band across the top-right corner
+.pricing-badge {
+  position: absolute;
+  top: 1.35rem;
+  right: -3.15rem;
+  width: 10.5rem;
+  transform: rotate(45deg);
+  background: linear-gradient(135deg, v.$brand-400, v.$brand-600);
+  color: #fff;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  padding: 0.4rem 0;
+  box-shadow: v.$shadow-soft;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+
+  svg {
+    flex-shrink: 0;
+    width: 1rem;
+    height: 1rem;
+    color: v.$brand-500;
+  }
+}
+
+.pricing-cta {
+  margin-top: auto;
+}
